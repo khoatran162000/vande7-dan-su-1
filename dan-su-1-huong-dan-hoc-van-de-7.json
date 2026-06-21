@@ -1,0 +1,422 @@
+[
+  {
+    "ID": 1,
+    "CauHoi": "Quyền sở hữu chỉ bao gồm quyền trực tiếp nắm giữ tài sản; quyền khai thác công dụng và quyền quyết định số phận pháp lý của tài sản là các quyền độc lập, không thuộc quyền sở hữu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 158 Bộ luật Dân sự 2015 quy định quyền sở hữu bao gồm ba quyền năng cấu thành là quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản. Quyền chiếm hữu phản ánh khả năng nắm giữ, chi phối; quyền sử dụng bao gồm khai thác công dụng, hưởng hoa lợi, lợi tức; quyền định đoạt cho phép chuyển quyền sở hữu, từ bỏ, tiêu dùng hoặc tiêu hủy tài sản. Ba quyền năng này hợp thành nội dung quyền sở hữu, dù trong thực tế chủ sở hữu có thể chuyển giao việc thực hiện một hoặc một số quyền cho người khác."
+  },
+  {
+    "ID": 2,
+    "CauHoi": "Quyền hưởng dụng hoặc quyền đối với bất động sản liền kề có thể tiếp tục tồn tại sau khi quyền sở hữu tài sản được chuyển cho người khác, trừ trường hợp luật có quy định khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 160 Bộ luật Dân sự 2015 xác định quyền khác đối với tài sản về nguyên tắc vẫn có hiệu lực khi quyền sở hữu được chuyển giao, trừ trường hợp Bộ luật hoặc luật khác có quy định khác. Vì vậy, chủ sở hữu mới không đương nhiên được xóa bỏ quyền hưởng dụng, quyền bề mặt hoặc quyền đối với bất động sản liền kề đã được xác lập hợp pháp. Quy tắc này bảo đảm tính ổn định của các quyền trực tiếp trên tài sản và bảo vệ chủ thể có quyền trước sự thay đổi chủ sở hữu."
+  },
+  {
+    "ID": 3,
+    "CauHoi": "Khi luật không quy định và các bên cũng không thỏa thuận về thời điểm chuyển quyền sở hữu, quyền sở hữu được xác lập tại thời điểm bên có quyền hoặc người đại diện hợp pháp của họ chiếm hữu tài sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 161 Bộ luật Dân sự 2015 quy định thứ tự xác định thời điểm xác lập quyền sở hữu: trước hết theo luật; nếu luật không quy định thì theo thỏa thuận; nếu cả luật và thỏa thuận đều không có thì theo thời điểm tài sản được chuyển giao. Thời điểm chuyển giao là khi bên có quyền hoặc người đại diện hợp pháp của họ chiếm hữu tài sản. Do đó, không thể mặc nhiên lấy ngày ký hợp đồng làm thời điểm chuyển quyền trong mọi giao dịch."
+  },
+  {
+    "ID": 4,
+    "CauHoi": "Tài sản chưa được chuyển giao mà phát sinh hoa lợi, lợi tức thì hoa lợi, lợi tức luôn thuộc bên nhận tài sản, dù các bên không có thỏa thuận.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 161 Bộ luật Dân sự 2015 quy định trong thời gian tài sản chưa được chuyển giao, hoa lợi và lợi tức thuộc về bên có tài sản chuyển giao, trừ trường hợp các bên có thỏa thuận khác. Điều này phù hợp với thực tế bên giao vẫn đang nắm giữ và khai thác tài sản trước thời điểm chuyển giao. Bên nhận chỉ được hưởng nếu có thỏa thuận hoặc căn cứ pháp luật khác. Vì vậy, quyền hưởng không tự động thuộc bên nhận chỉ vì hợp đồng đã được ký."
+  },
+  {
+    "ID": 5,
+    "CauHoi": "Chủ sở hữu về nguyên tắc phải chịu rủi ro đối với tài sản thuộc sở hữu của mình, nhưng các bên có thể thỏa thuận phân bổ rủi ro khác nếu pháp luật không cấm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 162 Bộ luật Dân sự 2015 đặt nguyên tắc chủ sở hữu chịu rủi ro về tài sản, bởi họ là người hưởng lợi ích cơ bản từ tài sản. Tuy nhiên, điều luật thừa nhận ngoại lệ theo thỏa thuận hoặc theo quy định của Bộ luật và luật liên quan. Do đó, trong hợp đồng các bên có thể xác định thời điểm chuyển rủi ro khác với thời điểm chuyển giao hoặc chuyển quyền, miễn thỏa thuận hợp pháp. Khi không có ngoại lệ, rủi ro thuộc chủ sở hữu tại thời điểm sự kiện xảy ra."
+  },
+  {
+    "ID": 6,
+    "CauHoi": "Nhà nước có thể trưng mua hoặc trưng dụng tài sản của tổ chức, cá nhân trong trường hợp thật cần thiết theo luật và phải thực hiện bồi thường theo giá thị trường.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 163 Bộ luật Dân sự 2015 cho phép Nhà nước trưng mua hoặc trưng dụng tài sản trong trường hợp thật cần thiết vì quốc phòng, an ninh, lợi ích quốc gia, tình trạng khẩn cấp hoặc phòng, chống thiên tai. Việc hạn chế quyền sở hữu này phải có căn cứ luật định và gắn với nghĩa vụ bồi thường theo giá thị trường. Cơ quan nhà nước không được tùy tiện tước đoạt tài sản chỉ bằng lý do quản lý hành chính thông thường."
+  },
+  {
+    "ID": 7,
+    "CauHoi": "Chủ sở hữu được tự bảo vệ tài sản bằng bất kỳ biện pháp nào mà họ cho là hiệu quả, kể cả biện pháp gây thiệt hại không cần thiết cho người xâm phạm.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 164 Bộ luật Dân sự 2015 thừa nhận quyền tự bảo vệ và ngăn chặn hành vi xâm phạm, nhưng biện pháp được sử dụng không được trái pháp luật. Chủ sở hữu phải lựa chọn cách thức phù hợp với tính chất, mức độ xâm phạm và không được lợi dụng việc bảo vệ tài sản để gây thiệt hại quá mức, xâm phạm tính mạng, sức khỏe hoặc tài sản của người khác. Nếu vượt giới hạn hợp pháp, chủ sở hữu vẫn có thể phải chịu trách nhiệm đối với hậu quả do mình gây ra."
+  },
+  {
+    "ID": 8,
+    "CauHoi": "Chủ sở hữu có thể đồng thời yêu cầu trả lại tài sản, chấm dứt hành vi cản trở trái pháp luật và bồi thường thiệt hại nếu đủ căn cứ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 164, Điều 166, Điều 169 và Điều 170 Bộ luật Dân sự 2015 ghi nhận nhiều phương thức bảo vệ quyền sở hữu, quyền khác đối với tài sản. Các yêu cầu này không nhất thiết loại trừ nhau. Nếu người khác vừa chiếm giữ tài sản không có căn cứ, vừa gây cản trở và làm phát sinh thiệt hại, chủ thể có quyền có thể yêu cầu trả lại tài sản, chấm dứt hành vi và bồi thường. Mỗi yêu cầu phải được chứng minh về căn cứ và hậu quả tương ứng."
+  },
+  {
+    "ID": 9,
+    "CauHoi": "Chủ sở hữu được quyền đòi lại tài sản từ người đang có quyền hưởng dụng hợp pháp đối với tài sản đó chỉ vì quyền sở hữu của mình có phạm vi rộng hơn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 166 Bộ luật Dân sự 2015 quy định chủ sở hữu không có quyền đòi lại tài sản từ sự chiếm hữu của chủ thể đang có quyền khác hợp pháp đối với tài sản. Quyền sở hữu vẫn tồn tại nhưng việc thực hiện quyền chiếm hữu phải tôn trọng quyền hưởng dụng, quyền bề mặt hoặc quyền khác đã được xác lập. Chủ sở hữu chỉ có thể yêu cầu trả lại khi quyền của người đang chiếm hữu đã chấm dứt hoặc họ sử dụng vượt quá phạm vi quyền."
+  },
+  {
+    "ID": 10,
+    "CauHoi": "Người thuê tài sản theo hợp đồng hợp pháp là người chiếm hữu có căn cứ pháp luật, dù không phải là chủ sở hữu tài sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm c khoản 1 Điều 165 Bộ luật Dân sự 2015 coi người được chuyển giao quyền chiếm hữu thông qua giao dịch dân sự phù hợp pháp luật là người chiếm hữu có căn cứ pháp luật. Hợp đồng thuê làm phát sinh quyền nắm giữ, sử dụng tài sản trong thời hạn và mục đích thỏa thuận nhưng không chuyển quyền sở hữu. Vì vậy, bên thuê vừa là người chiếm hữu thực tế, vừa có căn cứ pháp luật cho việc chiếm hữu; chủ sở hữu không thể đòi lại trước hạn nếu không có căn cứ hợp đồng hoặc pháp luật."
+  },
+  {
+    "ID": 11,
+    "CauHoi": "Người nhặt được tài sản bị đánh rơi đương nhiên có căn cứ pháp luật để giữ tài sản mà không cần thông báo hoặc thực hiện nghĩa vụ nào khác.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điểm d khoản 1 Điều 165 chỉ công nhận việc chiếm hữu của người phát hiện và giữ tài sản đánh rơi, bỏ quên là có căn cứ pháp luật khi người đó tuân thủ đầy đủ điều kiện của Bộ luật Dân sự và pháp luật liên quan. Người nhặt được phải thực hiện nghĩa vụ thông báo, giao nộp hoặc bảo quản theo quy định. Nếu cố tình che giấu, chiếm đoạt hoặc không thực hiện thủ tục cần thiết thì việc nắm giữ không còn phù hợp căn cứ luật định và có thể trở thành chiếm hữu không có căn cứ pháp luật."
+  },
+  {
+    "ID": 12,
+    "CauHoi": "Chiếm hữu có thể được thực hiện gián tiếp thông qua người khác đang nắm giữ tài sản theo ý chí của chủ thể có quyền.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 179 Bộ luật Dân sự 2015 định nghĩa chiếm hữu là việc nắm giữ, chi phối tài sản một cách trực tiếp hoặc gián tiếp như chủ thể có quyền. Chủ sở hữu giao tài sản cho người quản lý, người thuê hoặc người giữ hộ vẫn có thể thực hiện quyền chi phối gián tiếp trong phạm vi quan hệ pháp lý. Vì vậy, chiếm hữu không đồng nhất hoàn toàn với việc chính tay chủ thể đang cầm, giữ tài sản tại một thời điểm."
+  },
+  {
+    "ID": 13,
+    "CauHoi": "Người không phải chủ sở hữu không bao giờ có thể là người chiếm hữu tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 179 Bộ luật Dân sự 2015 khẳng định chiếm hữu bao gồm chiếm hữu của chủ sở hữu và chiếm hữu của người không phải chủ sở hữu. Người thuê, mượn, giữ hộ, quản lý theo ủy quyền hoặc người đang chiếm hữu không có căn cứ pháp luật đều có thể là người chiếm hữu theo nghĩa trạng thái thực tế. Cần phân biệt tình trạng chiếm hữu với quyền sở hữu; một người có thể đang nắm giữ tài sản mà không có quyền sở hữu, trong khi chủ sở hữu vẫn tồn tại về mặt pháp lý."
+  },
+  {
+    "ID": 14,
+    "CauHoi": "Người mua tài sản từ người không có quyền bán vẫn có thể được xác định là người chiếm hữu ngay tình nếu có căn cứ hợp lý để tin rằng bên bán có quyền định đoạt.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 180 Bộ luật Dân sự 2015 xác định chiếm hữu ngay tình dựa vào việc người chiếm hữu có căn cứ để tin mình có quyền đối với tài sản. Việc giao dịch xuất phát từ người không có quyền định đoạt làm cho chiếm hữu không có căn cứ pháp luật, nhưng người mua vẫn có thể ngay tình nếu không biết và không phải biết sai phạm. Các yếu tố như giấy tờ, địa điểm mua bán, giá cả, đặc tính đăng ký của tài sản và mức độ kiểm tra hợp lý đều có ý nghĩa đánh giá."
+  },
+  {
+    "ID": 15,
+    "CauHoi": "Người mua một xe máy không có giấy đăng ký, với giá thấp bất thường và không kiểm tra nguồn gốc luôn được suy đoán là ngay tình, nên không ai có thể chứng minh ngược lại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 184 tạo ra suy đoán ban đầu rằng người chiếm hữu ngay tình, nhưng đây là suy đoán có thể bị bác bỏ bằng chứng cứ. Đối với xe máy là tài sản phải đăng ký, việc thiếu giấy tờ, giá bán thấp bất thường và hoàn cảnh giao dịch đáng ngờ có thể chứng minh người mua phải biết người bán không có quyền. Khi đó, người mua được xác định là chiếm hữu không ngay tình theo Điều 181. Suy đoán pháp lý không đồng nghĩa với sự miễn trừ tuyệt đối khỏi nghĩa vụ thận trọng."
+  },
+  {
+    "ID": 16,
+    "CauHoi": "Việc người chiếm hữu giao tài sản cho người khác giữ hộ trong một thời gian nhất định đương nhiên làm gián đoạn quá trình chiếm hữu liên tục.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 182 Bộ luật Dân sự 2015 quy định chiếm hữu liên tục vẫn có thể tồn tại kể cả khi tài sản được giao cho người khác chiếm hữu. Chủ thể có thể duy trì sự chi phối gián tiếp thông qua người giữ hộ, người thuê hoặc người quản lý. Điều quan trọng là không có sự kiện pháp lý làm chấm dứt hoặc phủ nhận tình trạng chiếm hữu. Vì vậy, thay đổi người trực tiếp cầm giữ không tự động cắt đứt tính liên tục."
+  },
+  {
+    "ID": 17,
+    "CauHoi": "Một tranh chấp mới phát sinh nhưng chưa được giải quyết bằng bản án hoặc quyết định có hiệu lực pháp luật không tự động làm cho việc chiếm hữu mất tính liên tục.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 182 Bộ luật Dân sự 2015 quy định chiếm hữu liên tục là chiếm hữu trong một khoảng thời gian không có tranh chấp, hoặc có tranh chấp nhưng chưa được giải quyết bằng bản án, quyết định có hiệu lực pháp luật của Tòa án hoặc cơ quan có thẩm quyền. Do đó, việc một người gửi đơn hoặc tự nhận là chủ sở hữu chưa đủ làm gián đoạn. Kết quả giải quyết có hiệu lực mới có thể xác định lại quyền và tình trạng chiếm hữu."
+  },
+  {
+    "ID": 18,
+    "CauHoi": "Chiếm hữu công khai chỉ đòi hỏi người chiếm hữu không che giấu tài sản; việc sử dụng đúng công dụng và bảo quản tài sản không có ý nghĩa.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 183 Bộ luật Dân sự 2015 mô tả chiếm hữu công khai bằng nhiều biểu hiện: thực hiện minh bạch, không giấu giếm; tài sản được sử dụng theo tính năng, công dụng; và được bảo quản, giữ gìn như tài sản của chính mình. Những yếu tố này cho thấy người chiếm hữu thể hiện tình trạng nắm giữ ra bên ngoài một cách ổn định. Chỉ việc đặt tài sản ở nơi người khác nhìn thấy chưa chắc đủ nếu toàn bộ hành vi vẫn nhằm che giấu nguồn gốc hoặc quyền chiếm hữu."
+  },
+  {
+    "ID": 19,
+    "CauHoi": "Người đang chiếm hữu tài sản được suy đoán là ngay tình; người cho rằng họ không ngay tình phải đưa ra chứng cứ chứng minh.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 184 Bộ luật Dân sự 2015 chuyển gánh nặng chứng minh cho người phủ nhận sự ngay tình. Người đang chiếm hữu không phải ngay từ đầu chứng minh toàn bộ nguồn gốc hợp pháp của tài sản. Bên phản đối phải chỉ ra những tình tiết cho thấy người chiếm hữu biết hoặc phải biết mình không có quyền. Cơ chế suy đoán nhằm bảo vệ sự ổn định trong giao lưu, đặc biệt với tài sản không đăng ký thường được chuyển giao qua nhiều chủ thể."
+  },
+  {
+    "ID": 20,
+    "CauHoi": "Trong tranh chấp về quyền đối với tài sản, người đang chiếm hữu luôn phải chứng minh mình là chủ sở hữu trước khi được pháp luật bảo vệ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 184 Bộ luật Dân sự 2015 suy đoán người chiếm hữu là người có quyền đối với tài sản. Người tranh chấp với họ phải chứng minh người chiếm hữu không có quyền. Suy đoán này không khẳng định chắc chắn người chiếm hữu là chủ sở hữu, mà chỉ phân bổ gánh nặng chứng minh và duy trì trạng thái ổn định cho đến khi có chứng cứ ngược lại. Nếu bên tranh chấp chứng minh được quyền của mình, suy đoán sẽ bị bác bỏ."
+  },
+  {
+    "ID": 21,
+    "CauHoi": "Người chiếm hữu không công khai vẫn được hưởng cơ chế suy đoán về tình trạng và quyền của người chiếm hữu như người chiếm hữu công khai.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 183 Bộ luật Dân sự 2015 quy định việc chiếm hữu không công khai không được coi là căn cứ để suy đoán về tình trạng và quyền theo Điều 184. Tương tự, chiếm hữu không liên tục cũng không được hưởng cơ chế này theo khoản 2 Điều 182. Người cố ý che giấu việc nắm giữ tài sản không thể dựa trên chính trạng thái bí mật đó để yêu cầu suy đoán có lợi. Họ phải chứng minh quyền của mình theo các căn cứ pháp luật khác."
+  },
+  {
+    "ID": 22,
+    "CauHoi": "Người chiếm hữu có quyền yêu cầu bảo vệ tình trạng chiếm hữu khi bị xâm phạm, ngay cả khi họ chưa chứng minh được mình là chủ sở hữu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 185 Bộ luật Dân sự 2015 trao quyền bảo vệ cho người chiếm hữu khi việc chiếm hữu bị xâm phạm. Họ có thể yêu cầu chấm dứt hành vi, khôi phục tình trạng ban đầu, trả lại tài sản và bồi thường thiệt hại hoặc yêu cầu cơ quan có thẩm quyền áp dụng các biện pháp đó. Cơ chế này bảo vệ trạng thái thực tế và trật tự xã hội, tránh việc bất kỳ ai tự ý dùng sức mạnh thay đổi người đang nắm giữ tài sản trước khi quyền sở hữu được giải quyết."
+  },
+  {
+    "ID": 23,
+    "CauHoi": "Người được chủ sở hữu ủy quyền quản lý tài sản có thể xác lập quyền sở hữu theo thời hiệu tại Điều 236 nếu quản lý liên tục, công khai đủ ba mươi năm.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 187 Bộ luật Dân sự 2015 quy định người được chủ sở hữu ủy quyền quản lý không thể trở thành chủ sở hữu theo Điều 236. Họ biết rõ việc chiếm hữu xuất phát từ sự ủy quyền và phải thực hiện trong phạm vi, cách thức, thời hạn do chủ sở hữu xác định. Việc quản lý kéo dài không biến căn cứ chiếm hữu thành chiếm hữu không có căn cứ nhưng ngay tình. Khi ủy quyền chấm dứt, người quản lý phải hoàn trả tài sản."
+  },
+  {
+    "ID": 24,
+    "CauHoi": "Người thuê hoặc mượn tài sản không thể viện dẫn thời gian mình nắm giữ theo hợp đồng để trở thành chủ sở hữu theo Điều 236.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 188 Bộ luật Dân sự 2015 loại trừ người được giao tài sản thông qua giao dịch không chuyển quyền sở hữu khỏi việc xác lập quyền sở hữu theo thời hiệu tại Điều 236. Bên thuê hoặc mượn thừa nhận quyền của chủ sở hữu và chỉ được chiếm hữu theo mục đích, thời hạn hợp đồng. Dù nắm giữ trong thời gian dài, họ không đáp ứng bản chất của chiếm hữu không có căn cứ pháp luật nhưng ngay tình để trở thành chủ sở hữu."
+  },
+  {
+    "ID": 25,
+    "CauHoi": "Người chiếm hữu ngay tình, liên tục và công khai một động sản trong chín năm thì đương nhiên trở thành chủ sở hữu theo Điều 236.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 236 Bộ luật Dân sự 2015 yêu cầu thời hạn mười năm đối với động sản và ba mươi năm đối với bất động sản. Ngoài thời gian, việc chiếm hữu hoặc được lợi phải không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai và không thuộc trường hợp luật quy định khác. Chín năm chưa đủ thời hạn đối với động sản. Người chiếm hữu cũng không thể chỉ dựa vào thời gian nếu biết mình không có quyền hoặc chiếm hữu bí mật, gián đoạn."
+  },
+  {
+    "ID": 26,
+    "CauHoi": "Khi đáp ứng đầy đủ Điều 236, quyền sở hữu của người chiếm hữu được xác lập kể từ thời điểm bắt đầu chiếm hữu chứ không chỉ từ ngày đủ mười năm hoặc ba mươi năm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 236 Bộ luật Dân sự 2015 quy định người đáp ứng các điều kiện trở thành chủ sở hữu kể từ thời điểm bắt đầu chiếm hữu. Đây là hiệu lực được luật ghi nhận sau khi thời hạn hoàn thành nhưng được xác định trở lại từ mốc khởi đầu. Tuy nhiên, muốn hưởng hậu quả này, toàn bộ quá trình phải ngay tình, liên tục và công khai; chỉ một giai đoạn không đáp ứng có thể làm mất điều kiện áp dụng hoặc ảnh hưởng cách tính thời gian."
+  },
+  {
+    "ID": 27,
+    "CauHoi": "Chủ sở hữu được thực hiện mọi hành vi để nắm giữ, chi phối tài sản theo ý chí của mình nhưng vẫn phải tuân thủ pháp luật và đạo đức xã hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 186 Bộ luật Dân sự 2015 trao cho chủ sở hữu quyền chiếm hữu rộng, cho phép tự quyết cách thức nắm giữ và chi phối tài sản. Tuy nhiên, quyền này không tuyệt đối; hành vi không được trái pháp luật hoặc đạo đức xã hội. Chủ sở hữu không thể dùng quyền chiếm hữu để cất giữ vật bị cấm, gây nguy hiểm, cản trở quyền hợp pháp của người khác hoặc thực hiện mục đích trái pháp luật. Giới hạn này phù hợp nguyên tắc không lạm dụng quyền dân sự."
+  },
+  {
+    "ID": 28,
+    "CauHoi": "Người được giao tài sản theo hợp đồng thuê có quyền tự ý cho người thứ ba thuê lại trong mọi trường hợp vì họ đang có quyền chiếm hữu và sử dụng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 188 Bộ luật Dân sự 2015 quy định người được giao tài sản chỉ được chuyển quyền chiếm hữu, sử dụng cho người khác nếu được chủ sở hữu đồng ý. Ngoài ra còn phải tuân thủ nội dung hợp đồng và quy định chuyên biệt về thuê tài sản. Việc bên thuê đang nắm giữ hợp pháp không đồng nghĩa họ có đầy đủ quyền định đoạt việc sử dụng. Nếu tự ý cho thuê lại trái thỏa thuận, họ có thể vi phạm nghĩa vụ và phải chịu hậu quả dân sự."
+  },
+  {
+    "ID": 29,
+    "CauHoi": "Quyền sử dụng bao gồm cả quyền khai thác công dụng và quyền hưởng hoa lợi, lợi tức từ tài sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 189 Bộ luật Dân sự 2015 định nghĩa quyền sử dụng bằng hai nhóm lợi ích: khai thác công dụng và hưởng hoa lợi, lợi tức. Khai thác công dụng là sử dụng tính năng của tài sản, như ở trong nhà hoặc vận hành máy. Hưởng hoa lợi, lợi tức là nhận sản vật tự nhiên hoặc khoản lợi từ việc khai thác. Chủ thể có thể có một hoặc cả hai nội dung tùy quyền sở hữu, hợp đồng hoặc quy định pháp luật."
+  },
+  {
+    "ID": 30,
+    "CauHoi": "Người không phải chủ sở hữu chỉ có thể sử dụng tài sản khi có hợp đồng trực tiếp với chủ sở hữu, không thể phát sinh quyền sử dụng từ quy định pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 191 Bộ luật Dân sự 2015 quy định người không phải chủ sở hữu được sử dụng tài sản theo thỏa thuận với chủ sở hữu hoặc theo quy định của pháp luật. Quyền sử dụng có thể phát sinh trong tình thế cấp thiết, từ quyền hưởng dụng, quyền đối với bất động sản liền kề, trạng thái chiếm hữu ngay tình hoặc căn cứ khác. Vì vậy, hợp đồng là căn cứ phổ biến nhưng không phải căn cứ duy nhất để người khác khai thác công dụng hoặc hưởng lợi từ tài sản."
+  },
+  {
+    "ID": 31,
+    "CauHoi": "Chủ sở hữu sử dụng tài sản trên đất của mình mà gây thiệt hại cho tài sản liền kề vẫn có thể bị hạn chế và phải chịu trách nhiệm, dù hành vi diễn ra trong phạm vi đất của mình.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 160, Điều 190 và các quy định về bất động sản liền kề xác định quyền sử dụng của chủ sở hữu không được gây thiệt hại hoặc ảnh hưởng đến lợi ích công cộng, quyền hợp pháp của người khác. Việc hành vi được thực hiện trong phạm vi đất riêng không loại trừ trách nhiệm nếu gây sụt lún, ô nhiễm, cản trở hoặc thiệt hại cho bất động sản xung quanh. Quyền sở hữu phải được thực hiện trong giới hạn an toàn, môi trường và quan hệ láng giềng."
+  },
+  {
+    "ID": 32,
+    "CauHoi": "Quyền định đoạt chỉ là quyền bán hoặc tặng cho tài sản, không bao gồm việc tiêu dùng hay tiêu hủy tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 192 Bộ luật Dân sự 2015 quy định quyền định đoạt bao gồm chuyển giao quyền sở hữu, từ bỏ quyền sở hữu, tiêu dùng hoặc tiêu hủy tài sản. Bán, trao đổi, tặng cho, để thừa kế là các hình thức định đoạt về pháp lý; tiêu dùng và tiêu hủy là định đoạt về thực tế vì làm mất hoặc thay đổi sự tồn tại của tài sản. Tuy nhiên, việc định đoạt phải hợp pháp và không được gây nguy hiểm, ô nhiễm hoặc xâm phạm quyền của người khác."
+  },
+  {
+    "ID": 33,
+    "CauHoi": "Người có quyền định đoạt tài sản phải có năng lực hành vi dân sự phù hợp và phải tuân thủ trình tự, thủ tục nếu pháp luật có quy định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 193 Bộ luật Dân sự 2015 đặt hai nhóm điều kiện: việc định đoạt phải do người có năng lực hành vi dân sự thực hiện không trái pháp luật; nếu pháp luật quy định trình tự, thủ tục thì phải tuân thủ. Vì vậy, quyền sở hữu tài sản không đồng nghĩa mọi chủ sở hữu đều tự mình ký mọi giao dịch. Người chưa thành niên, người mất năng lực hoặc giao dịch liên quan tài sản phải đăng ký có thể cần đại diện, sự đồng ý hoặc thủ tục đặc biệt."
+  },
+  {
+    "ID": 34,
+    "CauHoi": "Người không phải chủ sở hữu chỉ được định đoạt tài sản khi có ủy quyền của chủ sở hữu hoặc có căn cứ trực tiếp từ pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 195 Bộ luật Dân sự 2015 giới hạn quyền định đoạt của người không phải chủ sở hữu vào hai nhóm căn cứ: được chủ sở hữu ủy quyền hoặc được pháp luật trao quyền. Ví dụ, cơ quan bán đấu giá hoặc bên nhận bảo đảm có thể xử lý tài sản khi đủ điều kiện luật định. Người mượn, thuê hoặc giữ hộ không được tự ý bán tài sản chỉ vì đang trực tiếp nắm giữ. Giao dịch không có quyền định đoạt có thể không ràng buộc chủ sở hữu và làm phát sinh trách nhiệm."
+  },
+  {
+    "ID": 35,
+    "CauHoi": "Một thỏa thuận thông thường giữa bên tặng cho và bên nhận có thể vĩnh viễn tước quyền bán tài sản của bên nhận, dù không có quy định của luật cho phép hạn chế đó.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 196 Bộ luật Dân sự 2015 quy định quyền định đoạt chỉ bị hạn chế trong trường hợp do luật quy định. Sau khi bên nhận đã trở thành chủ sở hữu, một điều kiện nhằm cấm tuyệt đối và vĩnh viễn việc bán tài sản không đương nhiên được công nhận nếu không có căn cứ pháp luật. Các bên có thể thỏa thuận nghĩa vụ hợp pháp trong giao dịch, nhưng không được tùy ý tạo ra một hạn chế đối vật trái với nguyên tắc quyền sở hữu và điều luật bắt buộc."
+  },
+  {
+    "ID": 36,
+    "CauHoi": "Khi bán tài sản thuộc di tích lịch sử - văn hóa theo luật, chủ sở hữu phải tôn trọng quyền ưu tiên mua của Nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 196 Bộ luật Dân sự 2015 quy định Nhà nước có quyền ưu tiên mua khi tài sản đem bán thuộc di tích lịch sử - văn hóa theo pháp luật về di sản văn hóa. Đây là trường hợp hạn chế quyền định đoạt do luật quy định nhằm bảo vệ giá trị lịch sử, văn hóa. Chủ sở hữu vẫn có quyền bán nhưng phải thực hiện đúng cơ chế ưu tiên, không được bỏ qua chủ thể có quyền rồi chuyển tài sản cho người khác theo điều kiện trái quy định."
+  },
+  {
+    "ID": 37,
+    "CauHoi": "Trong tình thế cấp thiết, chủ sở hữu có quyền cản trở người khác sử dụng hoặc gây thiệt hại nhỏ đối với tài sản của mình, dù đó là cách duy nhất để ngăn thiệt hại lớn hơn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 171 Bộ luật Dân sự 2015 quy định trong tình thế cấp thiết, chủ sở hữu hoặc chủ thể có quyền khác không được cản trở người khác dùng tài sản hoặc gây thiệt hại đối với tài sản để ngăn chặn, làm giảm nguy hiểm hay thiệt hại lớn hơn. Điều kiện là nguy cơ thực tế, trực tiếp, không còn cách khác và thiệt hại gây ra nhỏ hơn thiệt hại cần ngăn chặn. Chủ sở hữu bị thiệt hại có quyền được bồi thường theo Điều 595."
+  },
+  {
+    "ID": 38,
+    "CauHoi": "Hành vi gây thiệt hại tài sản trong tình thế cấp thiết luôn được coi là hành vi xâm phạm quyền sở hữu trái pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 3 Điều 171 Bộ luật Dân sự 2015 xác định gây thiệt hại trong tình thế cấp thiết không phải là hành vi xâm phạm quyền sở hữu hoặc quyền khác đối với tài sản. Đây là trường hợp pháp luật chấp nhận hy sinh lợi ích nhỏ để ngăn nguy cơ lớn hơn. Tuy nhiên, chủ sở hữu tài sản bị thiệt hại không phải tự gánh toàn bộ tổn thất mà có thể được bồi thường theo quy định. Nếu hành vi vượt quá yêu cầu của tình thế cấp thiết thì phần vượt quá có thể bị coi là trái pháp luật."
+  },
+  {
+    "ID": 39,
+    "CauHoi": "Chủ sở hữu gây ô nhiễm khi khai thác tài sản chỉ cần dừng hành vi, không phải khắc phục hậu quả hoặc bồi thường thiệt hại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 172 Bộ luật Dân sự 2015 yêu cầu chủ thể thực hiện quyền sở hữu và quyền khác đối với tài sản phải tuân thủ pháp luật bảo vệ môi trường. Nếu gây ô nhiễm, họ phải chấm dứt hành vi, thực hiện các biện pháp khắc phục hậu quả và bồi thường thiệt hại. Ba nghĩa vụ này có thể được áp dụng đồng thời tùy hậu quả. Quyền sở hữu không phải căn cứ miễn trách nhiệm đối với tác động môi trường từ hoạt động sử dụng tài sản."
+  },
+  {
+    "ID": 40,
+    "CauHoi": "Đất đai và tài nguyên khoáng sản là tài sản công thuộc sở hữu toàn dân, do Nhà nước đại diện chủ sở hữu và thống nhất quản lý.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 197 Bộ luật Dân sự 2015 liệt kê đất đai, tài nguyên nước, tài nguyên khoáng sản, nguồn lợi ở vùng biển, vùng trời, tài nguyên thiên nhiên khác và tài sản do Nhà nước đầu tư, quản lý là tài sản công thuộc sở hữu toàn dân. Nhà nước không tham gia với tư cách một cá nhân sở hữu riêng mà đại diện chủ sở hữu và thống nhất quản lý. Việc chiếm hữu, sử dụng, định đoạt phải thực hiện trong phạm vi, trình tự do pháp luật quy định."
+  },
+  {
+    "ID": 41,
+    "CauHoi": "Doanh nghiệp được Nhà nước giao quản lý vốn, đất đai hoặc tài nguyên thì đương nhiên trở thành chủ sở hữu riêng của toàn bộ các tài sản đó.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 200 Bộ luật Dân sự 2015 phân biệt quyền của Nhà nước đối với tài sản thuộc sở hữu toàn dân được đầu tư vào doanh nghiệp với quyền quản lý, sử dụng của doanh nghiệp. Doanh nghiệp phải quản lý, sử dụng vốn, đất đai, tài nguyên và tài sản khác theo pháp luật liên quan; việc giao quản lý không tự chuyển toàn bộ tài sản thành sở hữu riêng. Quyền cụ thể phụ thuộc hình thức đầu tư, cơ chế vốn và quy định chuyên ngành."
+  },
+  {
+    "ID": 42,
+    "CauHoi": "Cá nhân, pháp nhân có thể được sử dụng đất hoặc khai thác tài nguyên thuộc sở hữu toàn dân nếu sử dụng đúng mục đích, có hiệu quả và thực hiện đầy đủ nghĩa vụ đối với Nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 203 Bộ luật Dân sự 2015 cho phép cá nhân, pháp nhân sử dụng đất, khai thác nguồn lợi thủy sản, tài nguyên thiên nhiên và tài sản khác thuộc sở hữu toàn dân theo điều kiện luật định. Việc khai thác không làm họ trở thành chủ sở hữu toàn dân, mà tạo ra quyền sử dụng hoặc quyền khai thác trong phạm vi được giao. Chủ thể phải sử dụng đúng mục đích, hiệu quả và thực hiện đầy đủ nghĩa vụ tài chính, bảo vệ tài nguyên và nghĩa vụ khác."
+  },
+  {
+    "ID": 43,
+    "CauHoi": "Sở hữu riêng là sở hữu của một cá nhân hoặc một pháp nhân đối với tài sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 205 Bộ luật Dân sự 2015 xác định sở hữu riêng là sở hữu của một cá nhân hoặc một pháp nhân. Dấu hiệu quan trọng là chỉ có một chủ thể sở hữu, không phụ thuộc tài sản phục vụ sinh hoạt hay kinh doanh. Tài sản của một công ty có tư cách pháp nhân là sở hữu riêng của pháp nhân, không phải sở hữu chung trực tiếp của các thành viên hoặc cổ đông, dù họ có quyền đối với phần vốn hoặc cổ phần."
+  },
+  {
+    "ID": 44,
+    "CauHoi": "Tài sản hợp pháp thuộc sở hữu riêng không bị hạn chế về số lượng và giá trị, nhưng việc sử dụng, định đoạt vẫn không được xâm phạm lợi ích công cộng hoặc quyền của người khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 205 khẳng định tài sản hợp pháp thuộc sở hữu riêng không bị hạn chế về số lượng, giá trị. Tuy nhiên, Điều 206 quy định việc chiếm hữu, sử dụng, định đoạt không được gây thiệt hại hoặc ảnh hưởng đến lợi ích quốc gia, dân tộc, lợi ích công cộng và quyền, lợi ích hợp pháp của người khác. Vì vậy, không hạn chế số lượng tài sản không đồng nghĩa quyền sở hữu được thực hiện tuyệt đối hoặc bất chấp quy định về an toàn, môi trường và trật tự."
+  },
+  {
+    "ID": 45,
+    "CauHoi": "Quyền sở hữu chung chỉ có thể được xác lập bằng hợp đồng giữa các đồng chủ sở hữu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 208 Bộ luật Dân sự 2015 quy định quyền sở hữu chung được xác lập theo thỏa thuận, theo quy định của pháp luật hoặc theo tập quán. Hợp đồng góp tiền mua tài sản là một căn cứ phổ biến, nhưng sở hữu chung còn có thể phát sinh từ hôn nhân, thừa kế, tài sản cộng đồng, mốc giới chung hoặc quy định khác. Vì vậy, không cần lúc nào cũng có một hợp đồng riêng giữa tất cả các chủ thể mới hình thành sở hữu chung."
+  },
+  {
+    "ID": 46,
+    "CauHoi": "Trong sở hữu chung theo phần, phần quyền sở hữu của từng chủ sở hữu được xác định đối với tài sản chung.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 209 Bộ luật Dân sự 2015 xác định dấu hiệu cơ bản của sở hữu chung theo phần là phần quyền của mỗi chủ sở hữu được xác định. Phần quyền có thể biểu hiện bằng tỷ lệ, giá trị hoặc căn cứ khác và là cơ sở xác định phạm vi quyền, nghĩa vụ. Việc xác định phần quyền không có nghĩa mỗi người đã sở hữu riêng một phần hiện vật cụ thể; tài sản vẫn là tài sản chung cho đến khi được phân chia hoặc xử lý theo quy định."
+  },
+  {
+    "ID": 47,
+    "CauHoi": "Mỗi chủ sở hữu chung theo phần luôn có quyền và nghĩa vụ bằng nhau đối với tài sản chung, dù tỷ lệ phần quyền khác nhau.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 209 Bộ luật Dân sự 2015 quy định quyền và nghĩa vụ của mỗi chủ sở hữu chung theo phần tương ứng với phần quyền sở hữu của mình, trừ trường hợp có thỏa thuận khác. Người có phần quyền lớn hơn về nguyên tắc được hưởng hoa lợi, lợi tức và chịu chi phí, nghĩa vụ tương ứng lớn hơn. Quyền ngang nhau là đặc trưng của sở hữu chung hợp nhất theo khoản 2 Điều 210, không phải quy tắc mặc định của sở hữu chung theo phần."
+  },
+  {
+    "ID": 48,
+    "CauHoi": "Trong sở hữu chung hợp nhất, phần quyền của từng chủ sở hữu không được xác định trước đối với tài sản chung.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 210 Bộ luật Dân sự 2015 quy định sở hữu chung hợp nhất là sở hữu chung mà phần quyền của mỗi chủ sở hữu không được xác định đối với tài sản chung. Các chủ sở hữu có quyền, nghĩa vụ ngang nhau, trừ cơ chế đặc thù do luật hoặc thỏa thuận hợp pháp quy định. Chỉ khi chia tài sản chung hợp nhất có thể phân chia thì tỷ lệ hoặc giá trị mỗi bên nhận mới được xác định theo thỏa thuận, luật hoặc quyết định của Tòa án."
+  },
+  {
+    "ID": 49,
+    "CauHoi": "Mọi sở hữu chung hợp nhất đều vĩnh viễn không thể phân chia.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 210 Bộ luật Dân sự 2015 chia sở hữu chung hợp nhất thành loại có thể phân chia và loại không phân chia. Sở hữu chung của vợ chồng là sở hữu chung hợp nhất có thể phân chia theo Điều 213. Tài sản chung của cộng đồng là sở hữu chung hợp nhất không phân chia theo Điều 211. Vì vậy, việc phần quyền chưa được xác định không đồng nghĩa tài sản không bao giờ được chia; phải xác định đúng loại sở hữu chung và căn cứ pháp luật."
+  },
+  {
+    "ID": 50,
+    "CauHoi": "Tài sản chung của cộng đồng chỉ có thể được hình thành từ tiền đóng góp trực tiếp của từng thành viên.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 211 Bộ luật Dân sự 2015 quy định tài sản chung của cộng đồng có thể hình thành theo tập quán, do thành viên cùng đóng góp, quyên góp, được tặng cho chung hoặc từ nguồn khác phù hợp pháp luật. Đối tượng nhằm thỏa mãn lợi ích chung hợp pháp của dòng họ, thôn, làng, cộng đồng tôn giáo hoặc cộng đồng dân cư khác. Vì vậy, việc không xác định khoản đóng góp riêng của từng người không làm mất tính chất tài sản chung cộng đồng."
+  },
+  {
+    "ID": 51,
+    "CauHoi": "Ban quản lý một công trình tín ngưỡng thuộc sở hữu chung của cộng đồng có toàn quyền bán tài sản chung nếu đa số thành viên đồng ý.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 211 Bộ luật Dân sự 2015 xác định các thành viên cộng đồng cùng quản lý, sử dụng, định đoạt tài sản theo thỏa thuận hoặc tập quán vì lợi ích chung. Ban quản lý thường chỉ là chủ thể đại diện tổ chức việc quản lý, không đương nhiên trở thành chủ sở hữu riêng hoặc có toàn quyền định đoạt. Tài sản cộng đồng là sở hữu chung hợp nhất không phân chia; việc bán phải tuân thủ cơ chế biểu quyết, thỏa thuận hoặc tập quán hợp pháp của toàn cộng đồng, không chỉ ý chí riêng của ban quản lý."
+  },
+  {
+    "ID": 52,
+    "CauHoi": "Tài sản chung của cộng đồng là sở hữu chung hợp nhất không phân chia.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 211 Bộ luật Dân sự 2015 quy định trực tiếp tài sản chung của cộng đồng là tài sản chung hợp nhất không phân chia. Tài sản được duy trì để phục vụ lợi ích chung, không gắn với phần quyền cụ thể của từng thành viên. Một thành viên rời cộng đồng hoặc chết không được yêu cầu chia một phần tài sản cộng đồng như tài sản riêng. Việc quản lý, sử dụng, định đoạt phải hướng đến mục đích chung và tuân thủ thỏa thuận, tập quán, pháp luật."
+  },
+  {
+    "ID": 53,
+    "CauHoi": "Tài sản chung của các thành viên gia đình cùng sống chung chỉ gồm tài sản đứng tên chủ hộ trên giấy tờ đăng ký.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 212 Bộ luật Dân sự 2015 xác định tài sản chung gia đình gồm tài sản do các thành viên đóng góp, cùng nhau tạo lập và tài sản khác được xác lập quyền sở hữu theo pháp luật. Việc giấy chứng nhận hoặc giấy tờ hành chính ghi tên chủ hộ không tự loại bỏ quyền của các thành viên đã góp tiền, công sức hoặc có căn cứ xác lập quyền. Khi tranh chấp phải làm rõ nguồn hình thành tài sản, thỏa thuận và tư cách từng thành viên, không chỉ nhìn tên trên giấy."
+  },
+  {
+    "ID": 54,
+    "CauHoi": "Việc định đoạt bất động sản chung của các thành viên gia đình về nguyên tắc phải có sự thỏa thuận của tất cả thành viên thành niên có năng lực hành vi dân sự đầy đủ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 212 Bộ luật Dân sự 2015 yêu cầu sự thỏa thuận của tất cả thành viên gia đình là người thành niên có năng lực hành vi dân sự đầy đủ khi định đoạt bất động sản, động sản có đăng ký hoặc tài sản là nguồn thu nhập chủ yếu của gia đình, trừ trường hợp luật quy định khác. Quy định bảo vệ quyền của những người cùng đóng góp, tạo lập tài sản. Người đứng tên chủ hộ không tự mình có toàn quyền bán toàn bộ tài sản chung."
+  },
+  {
+    "ID": 55,
+    "CauHoi": "Nếu các thành viên gia đình không có thỏa thuận về chế độ tài sản chung thì luôn áp dụng sở hữu chung hợp nhất giống tài sản chung của vợ chồng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đoạn cuối khoản 2 Điều 212 Bộ luật Dân sự 2015 quy định khi không có thỏa thuận thì áp dụng quy định về sở hữu chung theo phần, trừ trường hợp thuộc Điều 213 về sở hữu chung của vợ chồng. Do đó, tài sản chung của các thành viên gia đình không mặc nhiên là sở hữu chung hợp nhất. Phần quyền có thể được xác định theo mức đóng góp, công sức hoặc căn cứ khác, còn tài sản chung vợ chồng chịu chế độ hợp nhất có thể phân chia."
+  },
+  {
+    "ID": 56,
+    "CauHoi": "Vợ chồng có quyền ngang nhau trong việc chiếm hữu, sử dụng và định đoạt tài sản chung, đồng thời có thể thỏa thuận hoặc ủy quyền cho nhau thực hiện các quyền đó.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 và khoản 3 Điều 213 Bộ luật Dân sự 2015 quy định vợ chồng cùng tạo lập, phát triển khối tài sản chung, có quyền ngang nhau và có thể thỏa thuận hoặc ủy quyền cho nhau chiếm hữu, sử dụng, định đoạt. Quyền ngang nhau không có nghĩa mỗi người mặc nhiên sở hữu một nửa xác định đối với từng tài sản. Phần được hưởng chỉ được xác định khi chia theo thỏa thuận, pháp luật hôn nhân gia đình hoặc quyết định của Tòa án."
+  },
+  {
+    "ID": 57,
+    "CauHoi": "Tài sản chung của vợ chồng không thể được chia trong thời kỳ hôn nhân vì đây là sở hữu chung hợp nhất.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 213 Bộ luật Dân sự 2015 xác định sở hữu chung của vợ chồng là sở hữu chung hợp nhất có thể phân chia. Khoản 4 quy định tài sản chung có thể được chia theo thỏa thuận hoặc theo quyết định của Tòa án. Việc chia phải tuân thủ pháp luật hôn nhân và gia đình, bảo vệ quyền của người thứ ba và không được nhằm trốn tránh nghĩa vụ. Vì vậy, tính hợp nhất không loại trừ khả năng phân chia trong những điều kiện hợp pháp."
+  },
+  {
+    "ID": 58,
+    "CauHoi": "Hành lang, cầu thang và trang thiết bị dùng chung trong nhà chung cư về nguyên tắc thuộc sở hữu chung hợp nhất không phân chia của các chủ sở hữu căn hộ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 214 Bộ luật Dân sự 2015 quy định phần diện tích, trang thiết bị và tài sản dùng chung theo pháp luật nhà ở thuộc sở hữu chung hợp nhất của tất cả chủ sở hữu căn hộ và không phân chia, trừ trường hợp luật quy định khác hoặc tất cả chủ sở hữu có thỏa thuận khác. Những phần này phục vụ hoạt động chung của tòa nhà, không thể tách thành phần riêng tùy ý cho từng căn hộ."
+  },
+  {
+    "ID": 59,
+    "CauHoi": "Chủ sở hữu căn hộ có diện tích lớn hơn luôn có nhiều quyền hơn trong việc quản lý, sử dụng tài sản chung của nhà chung cư.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 214 Bộ luật Dân sự 2015 quy định các chủ sở hữu căn hộ có quyền, nghĩa vụ ngang nhau trong việc quản lý, sử dụng tài sản dùng chung, trừ trường hợp luật hoặc thỏa thuận có quy định khác. Diện tích căn hộ riêng không tự động làm phát sinh quyền chiếm hữu một phần lớn hơn của hành lang, cầu thang hoặc thiết bị chung. Cơ chế đóng góp chi phí và biểu quyết có thể được luật nhà ở quy định riêng, nhưng không thể suy diễn đơn giản từ diện tích căn hộ."
+  },
+  {
+    "ID": 60,
+    "CauHoi": "Sở hữu chung hỗn hợp là sở hữu đối với tài sản do các chủ sở hữu thuộc các thành phần kinh tế khác nhau góp vốn để sản xuất, kinh doanh thu lợi nhuận.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 215 Bộ luật Dân sự 2015 xác định sở hữu chung hỗn hợp theo nguồn chủ thể và mục đích góp vốn. Tài sản chung có thể hình thành từ vốn góp, lợi nhuận hợp pháp của hoạt động sản xuất kinh doanh hoặc nguồn khác phù hợp pháp luật. Việc quản lý, sử dụng, định đoạt tuân theo quy định về sở hữu chung theo phần và pháp luật liên quan đến góp vốn, tổ chức hoạt động, trách nhiệm tài sản và phân chia lợi nhuận."
+  },
+  {
+    "ID": 61,
+    "CauHoi": "Tài sản thuộc sở hữu chung hỗn hợp được quản lý theo quy tắc của sở hữu chung theo phần, không phải mặc nhiên theo sở hữu chung hợp nhất.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 215 Bộ luật Dân sự 2015 dẫn chiếu việc chiếm hữu, sử dụng, định đoạt tài sản chung hỗn hợp đến Điều 209 về sở hữu chung theo phần. Phần quyền của các chủ sở hữu được xác định theo vốn góp, thỏa thuận và pháp luật liên quan. Vì vậy, mỗi chủ thể có quyền, nghĩa vụ tương ứng với phần của mình, chứ không mặc nhiên có quyền ngang nhau như trong sở hữu chung hợp nhất."
+  },
+  {
+    "ID": 62,
+    "CauHoi": "Việc quản lý tài sản chung luôn phải được tất cả chủ sở hữu nhất trí, không có trường hợp thỏa thuận hoặc pháp luật quy định phương thức khác.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 216 Bộ luật Dân sự 2015 đặt nguyên tắc các chủ sở hữu chung cùng quản lý tài sản theo nguyên tắc nhất trí, nhưng đồng thời thừa nhận ngoại lệ nếu có thỏa thuận khác hoặc pháp luật quy định khác. Các chủ sở hữu có thể giao một người quản lý, quy định cơ chế biểu quyết theo tỷ lệ hoặc tuân theo cơ chế chuyên ngành. Vì vậy, nhất trí là quy tắc mặc định, không phải yêu cầu cứng nhắc áp dụng cho mọi quyết định quản lý."
+  },
+  {
+    "ID": 63,
+    "CauHoi": "Chủ sở hữu chung theo phần được hưởng hoa lợi, lợi tức từ tài sản chung tương ứng với phần quyền của mình, trừ khi có thỏa thuận hoặc pháp luật quy định khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 217 Bộ luật Dân sự 2015 gắn quyền khai thác công dụng, hưởng hoa lợi, lợi tức với tỷ lệ phần quyền sở hữu. Nếu một người có ba mươi phần trăm quyền sở hữu thì về nguyên tắc được hưởng lợi ích và chịu nghĩa vụ tương ứng. Các bên có thể thỏa thuận phân chia khác, chẳng hạn dựa vào công sức quản lý, nếu thỏa thuận hợp pháp. Quy tắc này khác với sở hữu chung hợp nhất, nơi các chủ sở hữu có quyền ngang nhau."
+  },
+  {
+    "ID": 64,
+    "CauHoi": "Một chủ sở hữu chung theo phần có thể định đoạt phần quyền sở hữu của mình mà không cần chuyển nhượng toàn bộ tài sản chung.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 218 Bộ luật Dân sự 2015 cho phép mỗi chủ sở hữu chung theo phần định đoạt phần quyền sở hữu của mình. Đối tượng chuyển nhượng là phần quyền trong khối tài sản chung, không nhất thiết là một phần hiện vật đã tách riêng. Tuy nhiên, khi bán cho người ngoài phải tôn trọng quyền ưu tiên mua của các đồng chủ sở hữu và thực hiện thông báo bằng văn bản với điều kiện bán giống nhau."
+  },
+  {
+    "ID": 65,
+    "CauHoi": "Khi bán phần quyền sở hữu đối với bất động sản chung theo phần, người bán chỉ cần thông báo miệng cho các đồng chủ sở hữu và chờ một tháng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 3 Điều 218 Bộ luật Dân sự 2015 yêu cầu thông báo việc bán và các điều kiện bán phải được thể hiện bằng văn bản. Đối với bất động sản, thời hạn ưu tiên mua là ba tháng kể từ ngày các đồng chủ sở hữu nhận được thông báo; đối với động sản là một tháng. Điều kiện bán cho đồng chủ sở hữu phải giống điều kiện bán cho người ngoài. Thông báo miệng và thời hạn một tháng không đáp ứng yêu cầu đối với bất động sản."
+  },
+  {
+    "ID": 66,
+    "CauHoi": "Khi quyền ưu tiên mua của đồng chủ sở hữu bị vi phạm, biện pháp mà Điều 218 quy định là yêu cầu Tòa án chuyển quyền và nghĩa vụ của người mua sang cho mình, chứ không mặc nhiên làm hợp đồng vô hiệu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 218 Bộ luật Dân sự 2015 cho phép chủ sở hữu chung theo phần bị vi phạm quyền ưu tiên mua yêu cầu Tòa án chuyển sang cho mình quyền và nghĩa vụ của người mua. Thời hạn yêu cầu là ba tháng kể từ ngày phát hiện vi phạm; bên có lỗi còn phải bồi thường nếu gây thiệt hại. Điều luật không quy định hợp đồng với người mua ngoài mặc nhiên vô hiệu chỉ vì vi phạm quyền ưu tiên. Hậu quả pháp lý trọng tâm là thay thế vị trí người mua."
+  },
+  {
+    "ID": 67,
+    "CauHoi": "Nếu một đồng chủ sở hữu từ bỏ phần quyền đối với động sản chung thì phần quyền đó về nguyên tắc thuộc các chủ sở hữu chung còn lại.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 5 Điều 218 Bộ luật Dân sự 2015 quy định khi một chủ sở hữu chung đối với động sản từ bỏ phần quyền hoặc chết mà không có người thừa kế, phần quyền đó thuộc sở hữu chung của các chủ sở hữu còn lại. Quy tắc khác với bất động sản, nơi phần quyền về nguyên tắc thuộc Nhà nước, trừ sở hữu chung của cộng đồng. Vì vậy, loại tài sản có ý nghĩa quyết định đối với hậu quả của việc từ bỏ hoặc không có người thừa kế."
+  },
+  {
+    "ID": 68,
+    "CauHoi": "Nếu một đồng chủ sở hữu từ bỏ phần quyền đối với bất động sản chung thì phần quyền đó trong mọi trường hợp thuộc các đồng chủ sở hữu còn lại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 4 Điều 218 Bộ luật Dân sự 2015 quy định phần quyền đối với bất động sản mà chủ sở hữu từ bỏ hoặc chết không có người thừa kế về nguyên tắc thuộc về Nhà nước. Ngoại lệ là tài sản thuộc sở hữu chung của cộng đồng, khi đó phần quyền thuộc sở hữu chung của các chủ sở hữu còn lại. Do đó, không thể áp dụng quy tắc đối với động sản cho mọi bất động sản chung."
+  },
+  {
+    "ID": 69,
+    "CauHoi": "Mỗi chủ sở hữu chung có thể yêu cầu chia tài sản chung có thể phân chia, nhưng nếu các bên đã thỏa thuận duy trì sở hữu chung trong một thời hạn thì chỉ được yêu cầu chia khi hết thời hạn đó.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 219 Bộ luật Dân sự 2015 ghi nhận quyền yêu cầu chia tài sản chung có thể phân chia. Tuy nhiên, nếu tình trạng sở hữu chung phải được duy trì trong một thời hạn theo thỏa thuận hoặc theo luật thì quyền yêu cầu chia chỉ được thực hiện khi thời hạn kết thúc. Khi tài sản không thể chia bằng hiện vật, chủ sở hữu có yêu cầu chia có thể bán phần quyền của mình, trừ khi các đồng chủ sở hữu có thỏa thuận khác."
+  },
+  {
+    "ID": 70,
+    "CauHoi": "Sở hữu chung có thể chấm dứt khi tài sản chung được chia, một người được hưởng toàn bộ tài sản, tài sản chung không còn hoặc có căn cứ khác do luật quy định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 220 Bộ luật Dân sự 2015 liệt kê bốn nhóm căn cứ chấm dứt sở hữu chung. Khi tài sản đã chia, mỗi người có thể trở thành chủ sở hữu riêng; khi một người nhận toàn bộ phần quyền, không còn nhiều chủ sở hữu; khi tài sản bị tiêu hủy hoặc không còn, khách thể sở hữu chung chấm dứt; ngoài ra luật có thể quy định trường hợp khác. Việc một chủ thể chỉ tạm ngừng sử dụng tài sản chưa đủ làm quan hệ sở hữu chung chấm dứt."
+  }
+]
